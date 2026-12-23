@@ -7,9 +7,9 @@ import PackageDescription
 // The libhegel release this package is built against. Updated, together
 // with the checksums below, by Scripts/bump-libhegel.sh (run by the
 // libhegel-bump workflow); do not edit by hand.
-let libhegelVersion = "0.53.2"
-let xcframeworkChecksum = "f0486f8e68752034bb8a3cb2180c283b691615123b84163ef51546c1bc606177"
-let artifactbundleChecksum = "8613e1818d2ec060b52e843fb4ccd010b7a151d41468305800ebb04e52421c91"
+let libhegelVersion = "0.53.9"
+let xcframeworkChecksum = "deba698273f1bc6ca8d8aa3e9166160b12f93f38ef123d471a624dc13ab0d311"
+let artifactbundleChecksum = "43ff0cba8b249ff855c17f989f067bff9200ddbea4ceb8ba49789d398b4984e9"
 
 // libhegel ships as two binary targets: an XCFramework for Apple platforms
 // and a static-library artifact bundle for Linux and Windows. Releases of this package
